@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vania.ai Call Agent</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <h1>Vania AI</h1>
+            <span>Bilingual Voice Intelligence</span>
+        </div>
+        <div class="controls">
+            <input type="tel" id="phone" value="+91" placeholder="Enter Phone Number">
+            <button class="btn btn-green" id="callBtn" onclick="makeCall()">Test Call</button>
+            <button class="btn btn-blue" onclick="refreshSessions()">Refresh</button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- LEFT: Active Calls -->
+        <div class="column-left">
+            <div class="section-title">Active Calls</div>
+            <div id="sessionList">
+                <!-- Cards injected here -->
+                <div style="color:#64748b; font-size:0.9rem">No active calls.</div>
+            </div>
+        </div>
+
+        <!-- RIGHT: Transcript -->
+        <div class="column-right">
+            <div class="section-title">Transcript View</div>
+            <div class="chat-container">
+                <div class="chat-header-bar" id="chatHeader">
+                    Select a call to view transcript
+                </div>
+                <div class="chat-messages" id="chatArea">
+                    <!-- Messages injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
